@@ -1,0 +1,1 @@
+I have learned how to configure my name, email, default branch, the editor and also how to open a repository using git.
